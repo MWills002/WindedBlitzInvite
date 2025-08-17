@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GAMMAco//Windam Blitz Release//EN
+BEGIN:VEVENT
+UID:windamblitz20250820@example.com
+DTSTAMP:20250817T150000Z
+DTSTART:20250820T190000Z
+DTEND:20250820T200000Z
+SUMMARY:Windam Blitz Release
+DESCRIPTION:The official release of Windam Blitz! Download and play now.
+LOCATION:https://your-download-link.com
+END:VEVENT
+END:VCALENDAR
